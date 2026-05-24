@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #133848;
+  --color-brand-dark: #0c2530;
+}
+
+/* 1. CONFIGURACIÓN BASE (PARA PANTALLA) */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  overflow-x: hidden; /* Evita scroll horizontal */
+  overflow-y: auto;   /* PERMITE SCROLL VERTICAL EN PANTALLA */
+  background-color: #f3f4f6; /* Gris claro de fondo en pantalla */
+}
+
+/* =========================================
+   2. CONFIGURACIÓN DE IMPRESIÓN (PARA PAPEL)
+   ========================================= */
+@media print {
+  
+  @page {
+    size: auto; 
+    margin: 0mm; 
+  }
+
+  /* Ocultar todo lo que no sea el área de impresión */
+  body * {
+    visibility: hidden;
+  }
+
+  /* Configurar el contenedor de impresión */
+  #print-area, #print-area * {
+    visibility: visible;
+  }
+
+  #print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    z-index: 9999;
+  }
+
+  /* Resetear estilos globales para que no interfieran */
+  html, body, #root {
+    overflow: visible !important; /* Importante para que imprima todo el largo */
+    height: auto !important;
+    background: white !important;
+  }
+
+  /* Ajuste de colores exactos */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
