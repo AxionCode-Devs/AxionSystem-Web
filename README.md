@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+<h1 align="center">AxionSystem | Asset Management 💎</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <strong>Solución Web de Clase Empresarial (B2B)</strong><br>
+  Sistema de grado de producción desarrollado a medida para optimizar el departamento de Activos Fijos en entornos corporativos de gran escala. La plataforma transforma el control administrativo de inventarios en un ecosistema ágil, seguro e inmutable, sustituyendo procesos manuales por flujos automatizados.
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <a href="https://axionsystem-demo.vercel.app/" target="_blank"><strong>🌐 Explorar Demo en Vivo</strong></a><br>
+  <sub>⚠️ <strong>Nota:</strong> "AxionSystem" es una versión de demostración (Marca Blanca) adaptada para este portafolio, basada en un proyecto de implementación real. Los datos presentados son ficticios y la plataforma opera en un entorno aislado para fines de exhibición técnica.</sub>
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 💻 Vista General del Sistema
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+El sistema cuenta con una interfaz limpia, moderna, diseñada para priorizar la usabilidad y facilitar la gestión operativa:
 
-## Expanding the ESLint configuration
+[AxionSystem - Dashboard]<img width="1920" height="1440" alt="511shots_so" src="https://github.com/user-attachments/assets/fe2c30df-3470-45f3-9072-ed81c7a58bea" />
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+[AxionSystem - Inventario]<img width="1920" height="1440" alt="192shots_so" src="https://github.com/user-attachments/assets/a1e694cc-60b5-4705-9120-b4949c811e08" />
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+[AxionSystem - Historial de Operaciones]<img width="1920" height="1440" alt="671shots_so" src="https://github.com/user-attachments/assets/3787f3cb-a3d2-4157-b813-068c28bc149d" />
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## ✨ Características y Módulos Pilares
+
+- **Panel de Control Analítico (Dashboard):** Centro de mando interactivo en tiempo real que convierte los datos crudos del almacén en inteligencia de negocio.
+- **Gestión de Fichas Técnicas (Inventario Centralizado):** Expediente técnico maestro y detallado de cada activo (series, marcas, modelos e historial de configuración) equipado con motores de búsqueda dinámica predictiva en tiempo real.
+- **Carga Masiva de Datos (CSV):** Motor de importación inteligente diseñado para migrar inventarios masivos en minutos, incluyendo un validador en tiempo real que previene la duplicidad de registros y errores de taxonomía.
+- **Seguridad por Roles (RBAC):** Control de acceso estricto que limita la visibilidad, edición y administración de módulos sensibles del sistema basándose exclusivamente en los perfiles jerárquicos de la corporación.
+
+---
+
+<p align="center">
+  Desarrollado e implementado como proyecto de desarrollo técnico por el equipo de <strong>AxionCode</strong>.
+</p>
